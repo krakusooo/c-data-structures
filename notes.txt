@@ -12,3 +12,5 @@ bst delete node
 basic tests
 benchmark added
 doubly linked list
+cleanup done
+queue done
