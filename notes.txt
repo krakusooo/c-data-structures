@@ -2,3 +2,4 @@ start learning C
 linked list done
 stack push/pop
 binary search tree
+quicksort working
