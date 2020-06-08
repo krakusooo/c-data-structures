@@ -3,3 +3,4 @@ linked list done
 stack push/pop
 binary search tree
 quicksort working
+memory fixes
