@@ -15,3 +15,4 @@ doubly linked list
 cleanup done
 queue done
 bfs dfs
+heap done
