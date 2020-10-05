@@ -17,3 +17,4 @@ queue done
 bfs dfs
 heap done
 matrix mult
+queue fix
