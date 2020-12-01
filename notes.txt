@@ -18,3 +18,4 @@ bfs dfs
 heap done
 matrix mult
 queue fix
+trie impl
