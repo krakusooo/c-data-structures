@@ -6,3 +6,4 @@ quicksort working
 memory fixes
 graph algorithms
 bugfixes
+hash table chaining
