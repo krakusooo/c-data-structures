@@ -20,3 +20,4 @@ matrix mult
 queue fix
 trie impl
 makefile
+complexity table
