@@ -7,3 +7,4 @@ memory fixes
 graph algorithms
 bugfixes
 hash table chaining
+more sorting algos
