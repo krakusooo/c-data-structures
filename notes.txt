@@ -22,3 +22,4 @@ trie impl
 makefile
 complexity table
 adj list
+heap fix
