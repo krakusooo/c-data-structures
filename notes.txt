@@ -9,3 +9,4 @@ bugfixes
 hash table chaining
 more sorting algos
 bst delete node
+basic tests
