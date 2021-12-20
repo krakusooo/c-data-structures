@@ -27,3 +27,4 @@ circular queue
 binary search
 more sorting
 quicksort opt
+avl tree start
