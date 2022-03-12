@@ -29,3 +29,4 @@ more sorting
 quicksort opt
 avl tree start
 avl rotations
+expr eval
