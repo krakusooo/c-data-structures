@@ -11,3 +11,4 @@ more sorting algos
 bst delete node
 basic tests
 benchmark added
+doubly linked list
