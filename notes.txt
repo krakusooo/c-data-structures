@@ -33,3 +33,4 @@ expr eval
 deque impl
 dijkstra
 header files
+string hash
