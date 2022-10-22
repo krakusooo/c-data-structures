@@ -34,3 +34,4 @@ deque impl
 dijkstra
 header files
 string hash
+memory leak fix
